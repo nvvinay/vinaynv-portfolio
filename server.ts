@@ -58,14 +58,14 @@ const KB = [
       "SAFETEEN is an AI-powered teen safety and social media addiction prevention ecosystem built with Flutter, Dart, Python, TensorFlow Lite, Google ML Kit, Kotlin, and Android Accessibility Service. It features facial detection, blink-based liveness verification, apparent-age estimation, MobileFaceNet 192-dimensional embeddings for multi-child profile identification, parent-authorised PIN access, screen-time tracking, and configurable app time limits.",
   },
   {
-    tags: ["project", "microsleep", "drowsiness", "driver", "mediapipe", "ear", "fatigue"],
+    tags: ["project", "microsleep", "drowsiness", "driver", "mediapipe", "ear", "fatigue", "cv"],
     content:
-      "AI-Powered Microsleep Detection is a real-time drowsiness detection and driver alert system built with Python, OpenCV, and MediaPipe. It uses MediaPipe face mesh landmark tracking and custom Eye Aspect Ratio (EAR) triggers to monitor eye and facial cues for early fatigue alerts.",
+      "AI-Powered Microsleep Detection is a mini project built with Python, OpenCV, MediaPipe, and Computer Vision. It is a real-time driver drowsiness monitoring system using computer vision, facial landmark analysis, and Eye Aspect Ratio (EAR)-based analysis to detect prolonged eye closure and generate real-time alerts when microsleep or fatigue indicators are detected.",
   },
   {
-    tags: ["project", "cellroute", "v2x", "routing", "bangalore", "graph", "cellular"],
+    tags: ["project", "cellroute", "v2x", "routing", "bangalore", "graph", "cellular", "gnn"],
     content:
-      "CellRoute AI is an intelligent cellular-aware V2X routing engine built for reliable Vehicle-to-Everything communication across Bangalore. It optimises vehicle paths by analysing cellular connectivity, signal attenuation, and travel-time metrics using graph neural routing pipelines and large-scale travel-time simulation.",
+      "CellRoute AI is a cellular-aware intelligent routing engine for reliable Vehicle-to-Everything (V2X) communication across Bangalore built using Graph Neural Networks, V2X, and Travel-Time Simulation. It optimises vehicle paths using real-time cellular connectivity, signal attenuation, and travel-time metrics through graph neural routing pipelines and large-scale travel-time simulation.",
   },
   {
     tags: ["experience", "internship", "work", "elevate", "infosys", "springboard", "acm", "treasurer"],

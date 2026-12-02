@@ -79,42 +79,36 @@ export const PROJECTS: Project[] = [
   },
   {
     title: "AI-Powered Microsleep Detection",
-    subtitle: "Real-Time Drowsiness Detection & Driver Alert System",
+    subtitle: "Real-Time Driver Drowsiness Monitoring & Alert System",
     emoji: "👁️",
     gradient: "linear-gradient(140deg, #b91c1c, #dc2626)",
     about:
-      "Created a real-time drowsiness detection and driver alert system that monitors eye and facial cues to generate early fatigue alerts.",
+      "Real-time driver drowsiness monitoring system using computer vision, facial landmark analysis, and Eye Aspect Ratio (EAR)-based analysis to detect early signs of microsleep and generate driver fatigue alerts.",
     features: [
-      "Created a real-time drowsiness detection and driver alert system",
-      "Used MediaPipe face mesh landmark tracking and custom Eye Aspect Ratio (EAR) triggers",
-      "Monitored eye and facial cues to generate early fatigue alerts",
+      "Developed a real-time driver drowsiness monitoring system using computer vision and facial landmark analysis to identify early signs of microsleep.",
+      "Integrated Eye Aspect Ratio (EAR)-based analysis to detect prolonged eye closure and identify potential drowsiness patterns.",
+      "Implemented real-time alert generation to warn drivers when potential microsleep or fatigue indicators are detected.",
     ],
     link: "github.com/nvvinay",
-    year: "Computer Vision",
-    tech: ["Python", "OpenCV", "MediaPipe"],
+    year: "Mini Project",
+    tech: ["Python", "OpenCV", "MediaPipe", "Computer Vision"],
     featured: false,
     category: "cv",
   },
   {
     title: "CellRoute AI",
-    subtitle: "Intelligent V2X Routing",
+    subtitle: "Cellular-Aware Intelligent Routing for V2X Communication",
     emoji: "🚗",
     gradient: "linear-gradient(140deg, #059669, #10b981)",
     about:
-      "Built a cellular-aware intelligent routing engine for reliable Vehicle-to-Everything communication across Bangalore by analysing cellular connectivity, signal attenuation and travel-time metrics.",
+      "Cellular-aware intelligent routing engine for reliable Vehicle-to-Everything (V2X) communication across Bangalore, using graph neural routing pipelines and large-scale travel-time simulation to balance connectivity reliability and travel time.",
     features: [
-      "Built a cellular-aware intelligent routing engine for reliable Vehicle-to-Everything communication across Bangalore",
-      "Optimised vehicle paths by analysing cellular connectivity, signal attenuation and travel-time metrics",
-      "Used graph neural routing pipelines and large-scale travel-time simulation",
+      "Built a cellular-aware intelligent routing engine for reliable Vehicle-to-Everything (V2X) communication across Bangalore, optimising vehicle paths using real-time cellular connectivity, signal attenuation and travel-time metrics.",
+      "Developed graph neural routing pipelines with large-scale travel-time simulation to select routes that balance connectivity reliability and travel time.",
     ],
     link: "github.com/nvvinay",
     year: "MAHE Mobility Challenge",
-    tech: [
-      "Graph Neural Routing",
-      "V2X Communication",
-      "Cellular Connectivity Analysis",
-      "Travel-Time Simulation",
-    ],
+    tech: ["Graph Neural Networks", "V2X", "Travel-Time Simulation"],
     featured: false,
     category: "routing",
   },
@@ -327,14 +321,14 @@ export const KB = [
       "SAFETEEN is an AI-powered teen safety and social media addiction prevention ecosystem built with Flutter, Dart, Python, TensorFlow Lite, Google ML Kit, Kotlin, and Android Accessibility Service. It features facial detection, blink-based liveness verification, apparent-age estimation, MobileFaceNet 192-dimensional embeddings for multi-child profile identification, parent-authorised PIN access, screen-time tracking, and configurable app time limits.",
   },
   {
-    tags: ["project", "microsleep", "drowsiness", "driver", "mediapipe", "ear", "fatigue"],
+    tags: ["project", "microsleep", "drowsiness", "driver", "mediapipe", "ear", "fatigue", "cv"],
     content:
-      "AI-Powered Microsleep Detection is a real-time drowsiness detection and driver alert system built with Python, OpenCV, and MediaPipe. It uses MediaPipe face mesh landmark tracking and custom Eye Aspect Ratio (EAR) triggers to monitor eye and facial cues for early fatigue alerts.",
+      "AI-Powered Microsleep Detection is a mini project built with Python, OpenCV, MediaPipe, and Computer Vision. It is a real-time driver drowsiness monitoring system using computer vision, facial landmark analysis, and Eye Aspect Ratio (EAR)-based analysis to detect prolonged eye closure and generate real-time alerts when microsleep or fatigue indicators are detected.",
   },
   {
-    tags: ["project", "cellroute", "v2x", "routing", "bangalore", "graph", "cellular"],
+    tags: ["project", "cellroute", "v2x", "routing", "bangalore", "graph", "cellular", "gnn"],
     content:
-      "CellRoute AI is an intelligent cellular-aware V2X routing engine built for reliable Vehicle-to-Everything communication across Bangalore. It optimises vehicle paths by analysing cellular connectivity, signal attenuation, and travel-time metrics using graph neural routing pipelines and large-scale travel-time simulation.",
+      "CellRoute AI is a cellular-aware intelligent routing engine for reliable Vehicle-to-Everything (V2X) communication across Bangalore built using Graph Neural Networks, V2X, and Travel-Time Simulation. It optimises vehicle paths using real-time cellular connectivity, signal attenuation, and travel-time metrics through graph neural routing pipelines and large-scale travel-time simulation.",
   },
   {
     tags: ["experience", "internship", "work", "elevate", "infosys", "springboard", "acm", "treasurer"],

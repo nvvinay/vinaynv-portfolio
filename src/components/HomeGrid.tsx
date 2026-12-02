@@ -16,6 +16,7 @@ import {
   MapPin,
   Copy,
   Check,
+  Download,
   Award,
   User,
   Star,
@@ -49,6 +50,30 @@ export function HomeGrid({ onNavigate }: HomeGridProps) {
     navigator.clipboard.writeText(PROFILE.email);
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2000);
+  };
+
+  const handleDownloadResume = async (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    try {
+      const response = await fetch(PROFILE.resumeAssetPath);
+      if (!response.ok) throw new Error("Failed to fetch resume PDF");
+      const blob = await response.blob();
+      const blobUrl = window.URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = blobUrl;
+      link.setAttribute("download", "Vinay_NV_Resume.pdf");
+      document.body.appendChild(link);
+      link.click();
+      link.parentNode?.removeChild(link);
+      window.URL.revokeObjectURL(blobUrl);
+    } catch {
+      const link = document.createElement("a");
+      link.href = PROFILE.resumeAssetPath;
+      link.setAttribute("download", "Vinay_NV_Resume.pdf");
+      document.body.appendChild(link);
+      link.click();
+      link.parentNode?.removeChild(link);
+    }
   };
 
   const containerVariants = {
@@ -106,7 +131,7 @@ export function HomeGrid({ onNavigate }: HomeGridProps) {
             </a>
             <button
               onClick={copyEmail}
-              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--bg)] border border-[var(--border)] hover:bg-[var(--hover-bg)] hover:border-[var(--accent)] hover:text-[var(--accent)] text-[10px] md:text-[11px] text-[var(--text)] font-semibold font-mono tracking-tight transition duration-200 cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--bg)] border border-[var(--border)] hover:bg-[var(--hover-bg)] hover:border-[var(--accent)] hover:text-[var(--accent)] text-[10px] md:text-[11px] text-[var(--text)] font-semibold font-mono tracking-tight transition duration-200 cursor-pointer shrink-0"
             >
               {copiedEmail ? (
                 <>
@@ -122,8 +147,18 @@ export function HomeGrid({ onNavigate }: HomeGridProps) {
             </button>
 
             <a
+              href={PROFILE.resumeAssetPath}
+              download="Vinay_NV_Resume.pdf"
+              onClick={handleDownloadResume}
+              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--bg)] border border-[var(--border)] hover:bg-[var(--hover-bg)] hover:border-[var(--accent)] hover:text-[var(--accent)] text-[10px] md:text-[11px] text-[var(--text)] font-semibold font-mono tracking-tight transition duration-200 cursor-pointer shrink-0"
+            >
+              <Download className="w-3 h-3 text-[var(--accent-secondary)]" />
+              <span>Download Resume</span>
+            </a>
+
+            <a
               href={PROFILE.phoneHref}
-              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--bg)] border border-[var(--border)] hover:bg-[var(--hover-bg)] hover:border-[var(--accent)] hover:text-[var(--accent)] text-[10px] md:text-[11px] text-[var(--text)] font-semibold font-mono tracking-tight transition duration-200"
+              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--bg)] border border-[var(--border)] hover:bg-[var(--hover-bg)] hover:border-[var(--accent)] hover:text-[var(--accent)] text-[10px] md:text-[11px] text-[var(--text)] font-semibold font-mono tracking-tight transition duration-200 shrink-0"
             >
               <Phone className="w-3 h-3 text-[var(--accent-secondary)]" />
               <span>{PROFILE.phone}</span>
