@@ -1,0 +1,10 @@
+{
+  "name": "Vinay N V | AI & ML Engineer",
+  "description": "Portfolio of Vinay N V, an AI & ML Engineering student, Software Developer, and Co-founder of DeepFish AI LLP.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
